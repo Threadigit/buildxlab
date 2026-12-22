@@ -3,8 +3,9 @@
 ## Current layout (December 2026)
 
 Owner chose direction B: a light technology first screen with a diagram of two
-people, AI agents, then build, sell and run, followed by a proof strip. Sans
-headlines only, blue accent (#2f3fe0), no green, no serif. The diagram runs top
+people, AI agents, then build, sell and run, followed by a proof strip. The owner kept
+the emerald accent (#12a574) and asked for only the first screen to change:
+it is sans, while section headlines below stay in Newsreader. The diagram runs top
 to bottom on phones. This replaces earlier notes below where they differ.
 
 Owner direction: equally good on desktop and phone, and nothing that looks like a
