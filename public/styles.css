@@ -286,3 +286,11 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 /* One quiet tint: sage marks the AI agents and the part still done by people. */
 .node-agents b::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; background: #c2cbad; vertical-align: 2px; }
 .wire { stroke: #8e8784; }
+/* The 80/20 grid borrows the look of a GitHub contribution chart. */
+.cells i { border-radius: 3px; background: #40c463; }
+.cells i:nth-child(3n+1) { background: #30a14e; }
+.cells i:nth-child(7n+2) { background: #9be9a8; }
+.cells i:nth-child(5n+3) { background: #216e39; }
+.cells i:nth-child(n+81) { background: #d3d1d0; }
+.key { border-radius: 2px; background: #30a14e; }
+.key-people { background: #d3d1d0; }
