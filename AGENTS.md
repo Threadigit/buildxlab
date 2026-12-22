@@ -1,5 +1,11 @@
 # BuildxLab site
 
+Four pages: the home page leads with founder incubation and gives Technology,
+Training and Organisations one line each, linking to /technology, /training and
+/organisations. Keep all four parts. The home page has four dashed "Gap" boxes
+awaiting the owner's answers. Do not invent answers, and do not merge to main
+while any gap remains.
+
 Read README.md and DEPLOYMENT.md before changes. Keep the site static, lightweight,
 responsive, keyboard accessible and functional without JavaScript.
 

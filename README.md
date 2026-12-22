@@ -18,7 +18,7 @@ equipped with the right technology stack. Owned AI tools and computing are long-
 
 Fonts and graphics are served locally. See DESIGN.md for the approved brand reference. Font licenses are in public/assets/fonts/.
 The website is plain HTML and CSS and works without JavaScript. There is no
-section menu: each section name stays at the top while that section is read.
+section menu: each section name stays at the top while that section is read. Pages: home (founders), /technology, /training and /organisations.
 The browser icon uses a custom digital x; the social preview uses the full BuildxLab name. Contact and training links
 use x@buybuild.xyz, the temporary address requested by the owner.
 
