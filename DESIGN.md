@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Service pages (latest, replaces the artwork banners below): light typographic
+intro with the X mark and page name, then one dark panel holding the content.
+Owner found image banners and grey cards unattractive.
+
 Each service page has its own main block: Training two wide role rows with three
 stages each, Technology the system drawing in a dark panel, Organisations three
 stages side by side.

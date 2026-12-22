@@ -292,11 +292,6 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 .terms dd { margin: 0; }
 /* Service pages */
 .art-field { --art: url('/assets/art/field.webp'); }
-.page-hero>div { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; min-height: 500px; padding: 56px; border-radius: 12px; background: var(--art) center / cover, var(--ink); color: #f8f7f4; }
-.page-hero>div::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgb(10 10 9 / .62); }
-.page-label { margin-bottom: auto; padding-bottom: 56px; font-size: 15px; color: #e4e3de; }
-.page-hero h1 { max-width: 17ch; font-size: clamp(36px, 5.4vw, 76px); }
-.page-lead { max-width: 52ch; margin-block: 20px 32px; font-size: 18px; color: #e4e3de; }
 .block { padding-block: var(--space); }
 .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 56px; }
 .track { display: flex; flex-direction: column; align-items: flex-start; padding: 36px; border: 1px solid var(--rule); border-radius: 12px; background: #f5f4f4; }
@@ -312,9 +307,6 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 .steps h3 { font: 400 clamp(28px, 3vw, 42px)/1.15 var(--display); letter-spacing: -.04em; }
 .steps p { max-width: 46ch; color: var(--muted); }
 @media (max-width: 700px) {
-  .page-hero>div { min-height: 420px; padding: 24px; }
-  .page-label { padding-bottom: 40px; }
-  .page-hero .button { align-self: stretch; }
   .tracks, .steps li { grid-template-columns: 1fr; }
   .tracks { margin-top: 32px; gap: 16px; }
   .track { padding: 24px; }
@@ -322,13 +314,12 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 }
 /* One layout for large artwork blocks: headline left, support right */
 @media (min-width: 901px) {
-  .page-hero>div, .service-lead a { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr auto auto; column-gap: 88px; justify-items: start; align-content: stretch; }
-  .page-hero>div { min-height: 400px; }
+  .service-lead a { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr auto auto; column-gap: 88px; justify-items: start; align-content: stretch; }
   .service-lead a { min-height: 320px; }
-  .page-label, .service-lead h3 { grid-area: 1 / 1 / 2 / -1; align-self: start; margin: 0; padding: 0; }
-  .page-hero h1, .service-lead .service-line { grid-area: 2 / 1 / 4 / 2; align-self: end; margin: 0; padding: 0; }
-  .page-lead, .service-lead .service-line+p { grid-area: 2 / 2; align-self: end; margin: 0 0 24px; }
-  .page-hero .button, .service-lead .service-go { grid-area: 3 / 2; margin: 0; }
+  .service-lead h3 { grid-area: 1 / 1 / 2 / -1; align-self: start; margin: 0; padding: 0; }
+  .service-lead .service-line { grid-area: 2 / 1 / 4 / 2; align-self: end; margin: 0; padding: 0; }
+  .service-lead .service-line+p { grid-area: 2 / 2; align-self: end; margin: 0 0 24px; }
+  .service-lead .service-go { grid-area: 3 / 2; margin: 0; }
 }
 .company { min-height: 500px; }
 .ambition { padding-top: var(--space); }
@@ -355,3 +346,47 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
   .steps li { min-height: 0; gap: 12px; padding: 24px; }
   .diagram { margin-top: 32px; padding: 20px 12px; }
 }
+/* Service pages: open type like the home page, one dark panel for the content */
+.page-intro { display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px 88px; align-items: end; padding-block: 72px 80px; }
+.page-name { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; font: 400 20px/1.2 var(--display); letter-spacing: -.02em; }
+.page-name .mark { width: 15px; height: 15px; fill: currentColor; }
+.page-intro h1 { max-width: 16ch; font-size: clamp(40px, 5.6vw, 80px); line-height: 1.04; }
+.page-aside { display: flex; flex-direction: column; align-items: flex-start; gap: 28px; padding-bottom: 8px; }
+.page-aside p { max-width: 44ch; font-size: 18px; color: var(--muted); }
+.block { padding-block: 0 var(--space); }
+.panel { padding: 64px; border-radius: 16px; background: var(--ink); color: #f8f7f4; }
+.panel-head { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px 88px; align-items: end; padding-bottom: 48px; border-bottom: 1px solid rgb(255 255 255 / .16); }
+.panel-head h2 { font: 400 clamp(30px, 3.4vw, 48px)/1.1 var(--display); letter-spacing: -.04em; text-wrap: balance; }
+.panel-head p { max-width: 46ch; color: #c9c5c3; }
+.panel .tracks { grid-template-columns: 1fr 1fr; margin: 0; border: 0; }
+.panel .track { display: block; padding: 48px 56px 0 0; border: 0; }
+.panel .track+.track { padding: 48px 0 0 56px; border-left: 1px solid rgb(255 255 255 / .16); }
+.panel .track h3 { display: flex; align-items: center; gap: 14px; }
+.panel .track h3::before { content: ""; width: 12px; height: 12px; background: #40c463; }
+.panel .track p { color: #c9c5c3; }
+.panel .track ul { display: block; margin-top: 56px; }
+.panel .track li { display: block; min-height: 0; padding: 22px 0; border-top: 1px solid rgb(255 255 255 / .16); border-radius: 0; background: none; font-size: 24px; }
+.panel .track li:last-child { padding-bottom: 0; }
+.panel .steps { gap: 0; margin: 0; }
+.panel .steps li { min-height: 260px; gap: 56px; padding: 48px 40px 0; border-left: 1px solid rgb(255 255 255 / .16); border-radius: 0; background: none; }
+.panel .steps li:first-child { padding-left: 0; border-left: 0; }
+.panel .steps li:last-child { padding-right: 0; }
+.panel .steps h3 { font-size: clamp(32px, 3.6vw, 52px); }
+.panel .steps p { color: #c9c5c3; }
+.panel .diagram { margin: 0; padding: 56px 0 0; background: none; border-radius: 0; }
+@media (max-width: 900px) {
+  .page-intro, .panel-head { grid-template-columns: 1fr; }
+  .page-intro { padding-block: 40px 48px; }
+  .page-aside .button { align-self: stretch; }
+  .panel { padding: 24px; }
+  .panel-head { padding-bottom: 28px; }
+  .panel .tracks, .panel .steps { grid-template-columns: 1fr; }
+  .panel .track, .panel .track+.track { padding: 32px 0 0; border-left: 0; }
+  .panel .track+.track { margin-top: 32px; border-top: 1px solid rgb(255 255 255 / .16); }
+  .panel .track ul { margin-top: 28px; }
+  .panel .track li { padding-block: 16px; font-size: 20px; }
+  .panel .steps li, .panel .steps li:first-child, .panel .steps li:last-child { min-height: 0; gap: 10px; padding: 28px 0 0; border: 0; }
+  .panel .steps li+li { margin-top: 28px; border-top: 1px solid rgb(255 255 255 / .16); }
+  .panel .diagram { padding-top: 24px; }
+}
+.panel .node { color: var(--ink); }
