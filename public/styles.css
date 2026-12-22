@@ -12,7 +12,7 @@
   font-style: normal;
   font-display: swap;
 }
-:root { --paper: #efeeea; --card: #f8f7f4; --ink: #151514; --muted: #5c5b56; --rule: #d4d2cb; --accent: #ff5a1f; --display: 'Inter Tight', Arial, sans-serif; --space: 104px; }
+:root { --paper: #efeeea; --card: #f8f7f4; --ink: #151514; --muted: #5c5b56; --rule: #d4d2cb; --accent: #12a574; --display: 'Inter Tight', Arial, sans-serif; --space: 104px; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 62px; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.7 Inter, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
@@ -84,8 +84,8 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 
 .company-heading { margin-top: 56px; font: 400 13px/1.6 Inter, Arial, sans-serif; color: var(--muted); }
 .companies { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 16px; }
-.companies>a { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 340px; padding: 34px; border-radius: 14px; color: #f8f7f4; background: repeating-linear-gradient(90deg, transparent 0 39px, rgb(255 255 255 / .07) 39px 40px), radial-gradient(120% 90% at 100% 100%, rgb(255 90 31 / .55), transparent 62%), var(--ink); }
-.companies>a:nth-child(2) { background: repeating-linear-gradient(0deg, transparent 0 39px, rgb(255 255 255 / .07) 39px 40px), radial-gradient(120% 90% at 0% 100%, rgb(255 90 31 / .55), transparent 62%), var(--ink); }
+.companies>a { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 340px; padding: 34px; border-radius: 14px; color: #f8f7f4; background: repeating-linear-gradient(90deg, transparent 0 39px, rgb(255 255 255 / .07) 39px 40px), radial-gradient(120% 90% at 100% 100%, rgb(18 165 116 / .55), transparent 62%), var(--ink); }
+.companies>a:nth-child(2) { background: repeating-linear-gradient(0deg, transparent 0 39px, rgb(255 255 255 / .07) 39px 40px), radial-gradient(120% 90% at 0% 100%, rgb(18 165 116 / .55), transparent 62%), var(--ink); }
 .company-name { font: 400 clamp(36px, 4.4vw, 58px)/1.1 var(--display); letter-spacing: -.035em; }
 .company-team { display: flex; align-items: baseline; gap: 14px; font-size: 16px; }
 .company-team strong { font: 400 96px/1 var(--display); color: var(--accent); }
