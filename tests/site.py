@@ -44,7 +44,7 @@ with sync_playwright() as p:
   assert all(a.get_attribute('href').startswith('mailto:x@buybuild.xyz') for a in page.locator('.track>a').all())
   # Manual scrolling must update the current section in both directions, without changing history.
   original_hash=page.evaluate('location.hash')
-  for section_id in ['companies','technology','builders','organisations','builders','technology','companies']:
+  for section_id in ['companies','builders','organisations','builders','companies']:
    page.evaluate("id=>window.scrollTo(0,document.getElementById(id).getBoundingClientRect().top+scrollY-document.querySelector('.navigation').offsetHeight-16)",section_id)
    page.wait_for_function("id=>document.querySelector('.index a[aria-current=\"location\"]')?.getAttribute('href')==='#'+id",arg=section_id,timeout=3000)
    assert page.locator('.index a[aria-current="location"]').count()==1

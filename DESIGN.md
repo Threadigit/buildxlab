@@ -2,6 +2,9 @@
 
 ## Current layout (December 2026)
 
+Technology is one bold offer (BuildxLab helps people build), not a menu item.
+The menu is Founders, Training, Organisations; this replaces four item notes below.
+
 Owner supplied (December 2026): AI agents handle 60% of the work at Novacrust
 and 58% at Pagoramp. 80% remains the target. Update these only from the owner.
 

@@ -265,3 +265,12 @@ h1 { font-size: clamp(40px, 5.2vw, 74px); line-height: 1.04; letter-spacing: -.0
   .doors .arrow { grid-column: 2; grid-row: 1 / span 2; }
   .band::before { display: none; }
 }
+
+/* Three menu items; technology is one bold offer. */
+.index { grid-template-columns: repeat(3, 1fr); }
+.technology { display: flex; flex-direction: column; align-items: flex-start; gap: 26px; }
+.technology h2 { font: 400 clamp(36px, 5.6vw, 76px)/1.08 Newsreader, Georgia, serif; letter-spacing: -.025em; max-width: 18ch; text-wrap: balance; }
+.build-note { max-width: 58ch; color: var(--muted); font-size: 18px; }
+.doors a { min-height: 54px; }
+@media (max-width: 700px) { .index { grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 0 8px; } .index>a { gap: 6px; } }
+@media (max-width: 360px) { .nav-number { display: none; } }
