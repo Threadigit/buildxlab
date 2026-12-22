@@ -2,6 +2,12 @@
 
 ## Current layout (December 2026)
 
+Owner direction: equally good on desktop and phone, and nothing that looks like a
+template or generated site. So: left aligned editorial grid, hairline rules, 4px
+corners, no pills, floating bars, badges or decorative shapes. The first screen is
+headline, short text, one button and a three column ledger of owner supplied
+figures. This replaces earlier first screen descriptions below.
+
 The owner asked for a modern day website (not a software screen): the first
 screen is light, with a floating header, centred sans headline and three tiles
 holding only owner supplied facts. It replaces the dark scenes described below.
