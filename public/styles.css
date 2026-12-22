@@ -437,3 +437,5 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
   .floor h4 { line-height: 1.2; }
   .floor li { min-height: 76px; gap: 8px; }
 }
+/* Founders on Home has no floating label, so it needs less room above */
+.founders-start { padding-top: 24px; }

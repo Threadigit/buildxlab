@@ -37,7 +37,8 @@ Polish the current design rather than replacing it. A dark incubation section is
 authorized. The corporate heading is "Help Corporate Organisations make the transition".
 
 There is no section menu (owner removed it). Each section name floats at the top
-while that section is being read.
+while that section is being read. The owner removed the floating
+"Founders" name from the home page only.
 
 Also confirmed by the owner: training is online, and organisation work starts
 with a 30 minute call.
