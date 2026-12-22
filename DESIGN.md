@@ -2,6 +2,9 @@
 
 ## Current layout (December 2026)
 
+Diagram motion is CSS only: nodes rise in, then a light runs builders, agents,
+outputs on a 4.2s loop. Off under reduced motion.
+
 The home hero has one button, "Tell us what you're building" (owner removed
 "See the companies"). The hero stacks up to 1150px so the diagram has room.
 
