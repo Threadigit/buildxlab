@@ -293,3 +293,8 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 }
 @media (max-width: 420px) { .masthead-actions { gap: 12px; } .header-link { font-size: 13px; } .header-button { padding-inline: 12px; } }
 .also.band { padding-top: 0; }
+/* Company logos on the dark cards */
+.company-name img { display: block; max-width: 100%; }
+.logo-novacrust { height: 26px; width: auto; margin-block: 4px; filter: brightness(0) invert(1); }
+.logo-pagoramp { height: 30px; width: auto; margin-block: 2px; }
+.terms dd { margin: 0; }
