@@ -9,8 +9,8 @@ AI-native workflows. Technology handling 80% of work is an ambition. Do not pres
 future AI/compute ownership as already achieved, or funding as guaranteed.
 Use x@buybuild.xyz for contact until the owner supplies an official address.
 Write the name as BuildX Lab, using the supplied X logo as the X in the header
-and footer wordmark. The favicon uses a
-custom digital x, explicitly requested by the owner. Mention potential funding
+and footer wordmark. The favicon and touch icon use
+the same logo X (owner asked for the logo as favicon). Mention potential funding
 without naming a funding partner.
 
 Build and check relevant behavior before pushing. GitHub main deploys to Vercel.
