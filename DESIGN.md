@@ -2,8 +2,9 @@
 
 ## Current layout (December 2026)
 
-Diagram motion is CSS only: nodes rise in, then a light runs builders, agents,
-outputs on a 4.2s loop. Off under reduced motion.
+Owner rejected the node diagram animation and green glow. "How it works" is a
+dark panel: two builders, then Build, Sell, Run with monochrome focus moving on a
+12s CSS loop. No green there.
 
 The home hero has one button, "Tell us what you're building" (owner removed
 "See the companies"). The hero stacks up to 1150px so the diagram has room.
