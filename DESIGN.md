@@ -2,6 +2,9 @@
 
 ## Current layout (December 2026)
 
+Owner supplied (December 2026): AI agents handle 60% of the work at Novacrust
+and 58% at Pagoramp. 80% remains the target. Update these only from the owner.
+
 Copy is written in plain language for customers. The first screen offers three
 ways in (learn, build a company, organisation) beside the two incubated companies.
 Menu labels are Founders, Technology, Training, Organisations.

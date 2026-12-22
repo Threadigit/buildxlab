@@ -40,6 +40,7 @@ with sync_playwright() as p:
   assert 'We are working towards' in page.locator('.ambition').text_content()
   assert page.get_by_role('heading',name='Companies currently in incubation.').count()==1
   assert page.locator('.company-team').count()==2
+  assert all(x in page.locator('.companies').inner_text() for x in ['60%','58%'])
   assert all(a.get_attribute('href').startswith('mailto:x@buybuild.xyz') for a in page.locator('.track>a').all())
   # Manual scrolling must update the current section in both directions, without changing history.
   original_hash=page.evaluate('location.hash')
