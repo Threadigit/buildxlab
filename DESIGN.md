@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Owner wants visitors to see the Product Builder and Market Builder working with
+AI agents to build, sell and run. It is a still, full width drawing (class map)
+on Home and Technology. No animation, glow or green.
+
 Home opening (owner approved on preview): headline, one line, one button, then
 the Novacrust and Pagoramp cards. The cards live only here, and the funding
 sentence sits in the Founders section.
