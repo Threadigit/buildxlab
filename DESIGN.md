@@ -1,5 +1,17 @@
 # Design and content direction
 
+## Current layout (December 2026)
+
+The owner asked for the page structure of https://www.8090.ai/ to be adapted
+(claim, ambition, dark statement, proof, how it works, one closing action),
+with original visuals. This section replaces older layout notes below where they
+differ: order is Incubation, Technology, Builders, Organisations; one emerald green
+accent (--accent) joins the monochrome palette; the owner confirmed Novacrust and Pagoramp each have
+two people working on the business and are generating revenue (no amounts,
+profitability or evidence of the 80% figure); an 80/20 cell grid illustrates
+the ambition and is labelled as a target. The content rules, fonts and
+scroll-then-stick menu still apply.
+
 BuildxLab uses a restrained black-and-white identity. The page uses the company
 name; the favicon is a custom segmented digital x requested by the owner.
 The owner supplied this training deck as a brand reference:

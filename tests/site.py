@@ -4,7 +4,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 base=os.environ.get('BUILDXLAB_TEST_URL','http://127.0.0.1:8080')
 with sync_playwright() as p:
- browser=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox'])
+ browser=p.chromium.launch(executable_path='/usr/bin/chromium' if Path('/usr/bin/chromium').exists() else None,headless=True,args=['--no-sandbox'])
  for width,height in [(320,740),(390,844),(768,1024),(1024,768),(1440,900),(1920,1080)]:
   # The managed proxy CA is validated separately by curl; Chromium uses its own trust store.
   page=browser.new_page(ignore_https_errors=bool(os.environ.get('CODEX_PROXY_CERT')),viewport={'width':width,'height':height},reduced_motion='reduce')
@@ -39,10 +39,11 @@ with sync_playwright() as p:
   assert '80%' in page.locator('.ambition').inner_text()
   assert 'We are working towards' in page.locator('.ambition').text_content()
   assert page.get_by_role('heading',name='Companies currently in incubation.').count()==1
+  assert page.locator('.company-team').count()==2
   assert all(a.get_attribute('href').startswith('mailto:x@buybuild.xyz') for a in page.locator('.track>a').all())
   # Manual scrolling must update the current section in both directions, without changing history.
   original_hash=page.evaluate('location.hash')
-  for section_id in ['technology','builders','companies','organisations','companies','builders','technology']:
+  for section_id in ['companies','technology','builders','organisations','builders','technology','companies']:
    page.evaluate("id=>window.scrollTo(0,document.getElementById(id).getBoundingClientRect().top+scrollY-document.querySelector('.navigation').offsetHeight-16)",section_id)
    page.wait_for_function("id=>document.querySelector('.index a[aria-current=\"location\"]')?.getAttribute('href')==='#'+id",arg=section_id,timeout=3000)
    assert page.locator('.index a[aria-current="location"]').count()==1
