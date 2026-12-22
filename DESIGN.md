@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Home opening (owner approved on preview): headline, one line, one button, then
+the Novacrust and Pagoramp cards. The cards live only here, and the funding
+sentence sits in the Founders section.
+
 Owner rejected both the animated node diagram and the Build, Sell, Run panel.
 The home opening is type only, and Technology explains the three stages as
 still text. Do not add hero animation without the owner supplying a reference.
