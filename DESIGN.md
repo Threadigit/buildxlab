@@ -2,6 +2,11 @@
 
 ## Current layout (December 2026)
 
+Colour (owner chose "calmer and more credible", after reading 8090.ai): warm
+neutrals. Paper #ecebeb, ink #1d1918, no bright accent. Sage #c2cbad is the only
+tint. Card artwork is neutral graphite. This replaces the emerald notes. The
+footer has link columns and a large BuildX Lab wordmark.
+
 No section menu: a floating name (sticky, CSS only) announces Founders,
 Technology, Training and Organisations. The message about building the tool for
 the future of business sits under Technology; the first screen keeps "Build a
