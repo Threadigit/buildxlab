@@ -2,9 +2,9 @@
 
 ## Current layout (December 2026)
 
-Owner rejected the node diagram animation and green glow. "How it works" is a
-dark panel: two builders, then Build, Sell, Run with monochrome focus moving on a
-12s CSS loop. No green there.
+Owner rejected both the animated node diagram and the Build, Sell, Run panel.
+The home opening is type only, and Technology explains the three stages as
+still text. Do not add hero animation without the owner supplying a reference.
 
 The home hero has one button, "Tell us what you're building" (owner removed
 "See the companies"). The hero stacks up to 1150px so the diagram has room.

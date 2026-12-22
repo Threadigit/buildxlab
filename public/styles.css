@@ -362,36 +362,20 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
   .panel .steps li+li { border-top: 1px solid rgb(255 255 255 / .16); }
   .panel .steps li:last-child { padding-top: 28px; border-top: 1px solid rgb(255 255 255 / .16); }
 }
-/* How it works: the focus moves from Build to Sell to Run */
-.flow { min-width: 0; padding: 32px; border-radius: 16px; background: var(--ink); color: #f8f7f4; }
-.flow ul { list-style: none; padding: 0; }
-.flow b { display: block; font-weight: 400; font-family: var(--display); letter-spacing: -.025em; }
-.flow span { display: block; font-size: 13px; line-height: 1.45; color: #b5b0ad; }
-.flow-people { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.flow-people b { font-size: 20px; line-height: 1.3; }
-.flow-label { margin-block: 24px 0; padding-block: 16px; border-top: 1px solid rgb(255 255 255 / .14); font-size: 13px; color: #b5b0ad; }
-.flow-steps li { position: relative; display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 20px; padding-block: 20px; border-top: 1px solid rgb(255 255 255 / .14); }
-.flow-steps li:last-child { padding-bottom: 4px; }
-.flow-steps b { font-size: clamp(32px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -.04em; }
-.flow-steps li::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1px; background: #f8f7f4; transform: scaleX(0); transform-origin: left; }
-@media (prefers-reduced-motion: no-preference) {
-  .flow-steps li { animation: focus 12s infinite; }
-  .flow-steps li::before { animation: fill 12s linear infinite; }
-  .flow-steps li:nth-child(2), .flow-steps li:nth-child(2)::before { animation-delay: -8s; }
-  .flow-steps li:nth-child(3), .flow-steps li:nth-child(3)::before { animation-delay: -4s; }
+/* Home opening: type only */
+.introduction { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); min-height: 0; padding-block: 88px 112px; }
+.introduction .intro-copy { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px 88px; align-items: end; }
+.introduction h1 { grid-row: 1 / span 2; margin: 0; max-width: 13ch; font-size: clamp(44px, 6.4vw, 92px); line-height: 1.02; }
+.introduction .lead { margin: 0; align-self: end; }
+.introduction .actions { margin: 0; }
+/* Technology: Build, Sell, Run as still text */
+.plain-steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 56px; }
+.plain-steps li { padding-top: 24px; border-top: 1px solid var(--ink); }
+.plain-steps h3 { font: 400 clamp(32px, 3.6vw, 52px)/1.1 var(--display); letter-spacing: -.04em; }
+.plain-steps p { margin-top: 8px; color: var(--muted); }
+@media (max-width: 900px) {
+  .introduction { padding-block: 32px 48px; }
+  .introduction .intro-copy { grid-template-columns: 1fr; }
+  .introduction h1 { grid-row: auto; }
+  .plain-steps { grid-template-columns: 1fr; margin-top: 32px; }
 }
-@keyframes focus { 0%, 30% { color: #f8f7f4; } 36%, 97% { color: #8d8784; } 100% { color: #f8f7f4; } }
-@keyframes fill { 0% { transform: scaleX(0); opacity: 1; } 30% { transform: scaleX(1); opacity: 1; } 36%, 100% { transform: scaleX(1); opacity: 0; } }
-.panel .flow { padding: 48px 0 0; background: none; border-radius: 0; }
-.panel .flow-people { gap: 24px; }
-.panel .flow-people b { font-size: 26px; }
-@media (min-width: 901px) {
-  .panel .flow-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .panel .flow-steps li { display: block; padding-block: 24px 0; }
-}
-@media (max-width: 700px) {
-  .flow { padding: 22px; }
-  .flow-people b { font-size: 17px; }
-  .panel .flow { padding: 28px 0 0; }
-}
-.panel .diagram { padding-top: 0; }
