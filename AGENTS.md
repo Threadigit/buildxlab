@@ -17,8 +17,9 @@ Build and check relevant behavior before pushing. GitHub main deploys to Vercel.
 Check existing Vercel project/domain state before creating anything to avoid
 clobbering other projects. Preserve DNS records used for email.
 
-The ambition is a company of no more than two people, equipped with the right
-technology stack, with technology doing 80% of the work. Keep this aspirational.
+The ambition: people do no more than 20% of the work and technology does 80%.
+Companies start with two people, a Product Builder and a Market Builder. Keep
+this aspirational.
 Do not add the standalone "Start with AI-native building" section.
 
 Use Inter Tight for the first screen, name and card titles, Newsreader for section headlines below, with no section menu. Retain the clearer full-width training hierarchy.
