@@ -21,7 +21,7 @@ The ambition is a company of no more than two people, equipped with the right
 technology stack, with technology doing 80% of the work. Keep this aspirational.
 Do not add the standalone "Start with AI-native building" section.
 
-Use Inter Tight display type and the menu that scrolls beneath the introduction
+Use Newsreader for headlines, Inter Tight for the name and card titles, and the menu that scrolls beneath the introduction
 before sticking to the viewport. Retain the clearer full-width training hierarchy.
 The company heading is "Companies currently in incubation."
 
