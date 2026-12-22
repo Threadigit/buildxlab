@@ -12,14 +12,7 @@
   font-style: normal;
   font-display: swap;
 }
-@font-face {
-  font-family: Newsreader;
-  src: url('/assets/fonts/newsreader-latin.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-:root { --paper: #ecebeb; --ink: #1d1918; --muted: #5f5a58; --rule: #d9d6d5; --accent: #2f2b29; --display: 'Inter Tight', Arial, sans-serif; --serif: Newsreader, Georgia, serif; --space: 128px; --gutter: 56px; --radius: 8px; }
+:root { --paper: #ecebeb; --ink: #1d1918; --muted: #5f5a58; --rule: #d9d6d5; --accent: #2f2b29; --display: 'Inter Tight', Arial, sans-serif; --serif: 'Inter Tight', Arial, sans-serif; --space: 128px; --gutter: 56px; --radius: 8px; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 0; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 Inter, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
@@ -267,3 +260,6 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 @media (min-width: 1200px) { .people .node { padding-inline: 12px; } .people .node b { font-size: 18px; white-space: nowrap; } }
 /* Keep the three card dividers on one line. */
 @media (min-width: 1001px) { .company-open { min-height: 157px; } }
+/* One typeface throughout: sans headings need tighter spacing than the old serif. */
+.section-heading>h2, .contact h2 { letter-spacing: -.042em; }
+.ambition>div>p { letter-spacing: -.03em; }
