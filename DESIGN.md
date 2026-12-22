@@ -2,6 +2,11 @@
 
 ## Current layout (December 2026)
 
+Owner chose direction B: a light technology first screen with a diagram of two
+people, AI agents, then build, sell and run, followed by a proof strip. Sans
+headlines only, blue accent (#2f3fe0), no green, no serif. The diagram runs top
+to bottom on phones. This replaces earlier notes below where they differ.
+
 Owner direction: equally good on desktop and phone, and nothing that looks like a
 template or generated site. So: left aligned editorial grid, hairline rules, 4px
 corners, no pills, floating bars, badges or decorative shapes. The first screen is
