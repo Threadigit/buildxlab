@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Company and training cards sit on original generated artwork (public/assets/art/),
+not copied from the reference. Company descriptions summarise each company's own
+website. A third card invites founders to talk about incubation.
+
 The owner asked for the page structure of https://www.8090.ai/ to be adapted
 (claim, ambition, dark statement, proof, how it works, one closing action),
 with original visuals. This section replaces older layout notes below where they
