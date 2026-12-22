@@ -2,6 +2,9 @@
 
 ## Current layout (December 2026)
 
+One typeface: Inter Tight for all headings. No serif anywhere; older notes
+about Newsreader are replaced.
+
 Clean up pass: the scrolling slogan section, filler labels, step numbers and the
 large plus sign are removed. Sections share one two column header. Do not
 reintroduce these. Older notes mentioning them are replaced.

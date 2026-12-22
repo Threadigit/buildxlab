@@ -22,7 +22,7 @@ Companies start with two people, a Product Builder and a Market Builder. Keep
 this aspirational.
 Do not add the standalone "Start with AI-native building" section.
 
-Use Inter Tight for the first screen, name and card titles, Newsreader for section headlines below, with no section menu. Retain the clearer full-width training hierarchy.
+Use Inter Tight for every headline, the name and card titles (no serif), with no section menu. Retain the clearer full-width training hierarchy.
 The company heading is "Companies currently in incubation."
 
 Polish the current design rather than replacing it. A dark incubation section is
