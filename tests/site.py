@@ -44,7 +44,7 @@ with sync_playwright() as p:
   assert all(a.get_attribute('href').startswith('mailto:x@buybuild.xyz') for a in page.locator('.track>a').all())
   # Manual scrolling must update the current section in both directions, without changing history.
   original_hash=page.evaluate('location.hash')
-  for section_id in ['companies','builders','organisations','builders','companies']:
+  for section_id in ['companies','technology','builders','organisations','builders','technology','companies']:
    page.evaluate("id=>window.scrollTo(0,document.getElementById(id).getBoundingClientRect().top+scrollY-document.querySelector('.navigation').offsetHeight-16)",section_id)
    page.wait_for_function("id=>document.querySelector('.index a[aria-current=\"location\"]')?.getAttribute('href')==='#'+id",arg=section_id,timeout=3000)
    assert page.locator('.index a[aria-current="location"]').count()==1
@@ -57,7 +57,7 @@ with sync_playwright() as p:
   page.evaluate('window.scrollTo(0,document.documentElement.scrollHeight)')
   page.wait_for_function("document.querySelector('.index a[aria-current=\"location\"]')?.getAttribute('href')==='#organisations'",timeout=3000)
   assert abs(page.locator('.navigation').bounding_box()['y'])<2,'menu must stay pinned through the footer'
-  page.get_by_role('link',name='Back to BuildxLab home',exact=True).click()
+  page.get_by_role('link',name='Back to BuildX Lab home',exact=True).click()
   page.wait_for_function("!document.querySelector('.index a[aria-current]')",timeout=3000)
   page.mouse.move(0,0)
   page.screenshot(path=f'/tmp/buildxlab-{width}.png',full_page=True)

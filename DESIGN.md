@@ -2,6 +2,11 @@
 
 ## Current layout (December 2026)
 
+The name is written BuildX Lab, with the logo's X (inline SVG) as the X, in the
+header and footer. The first screen is one dark full width scene: headline, one
+main action and four figures. The menu below is Founders, Build with us,
+Training, Organisations. This replaces older notes about the first screen.
+
 Technology is one bold offer (BuildxLab helps people build), not a menu item.
 The menu is Founders, Training, Organisations; this replaces four item notes below.
 
