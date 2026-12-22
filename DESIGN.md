@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Home page lists other services under "Other ways to work with us.": Training
+first as a large card (same training founders get), then Technology and
+Organisations.
+
 Split into four pages: founders on the home page, the other three parts on their
 own pages. Founder terms show as a heading beside four question and answer rows.
 
