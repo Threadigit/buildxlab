@@ -3,7 +3,7 @@
 ## Current layout (December 2026)
 
 Split into four pages: founders on the home page, the other three parts on their
-own pages. Unanswered founder questions show as dashed gap boxes (preview only).
+own pages. Founder terms show as four plain columns under the companies.
 
 One typeface: Inter Tight for all headings. No serif anywhere; older notes
 about Newsreader are replaced.
