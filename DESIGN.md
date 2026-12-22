@@ -2,6 +2,9 @@
 
 ## Current layout (December 2026)
 
+Headlines use Newsreader (self hosted). The name and card titles stay in Inter
+Tight and body text in Inter.
+
 Company and training cards sit on original generated artwork (public/assets/art/),
 not copied from the reference. Company descriptions summarise each company's own
 website. A third card invites founders to talk about incubation.

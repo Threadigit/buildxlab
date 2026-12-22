@@ -12,6 +12,13 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: Newsreader;
+  src: url('/assets/fonts/newsreader-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 :root { --paper: #efeeea; --card: #f8f7f4; --ink: #151514; --muted: #5c5b56; --rule: #d4d2cb; --accent: #12a574; --display: 'Inter Tight', Arial, sans-serif; --space: 128px; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 62px; }
@@ -201,3 +208,6 @@ h1 { font-size: clamp(34px, 4.5vw, 62px); line-height: 1.1; letter-spacing: -.03
   .tracks .track { min-height: 320px; }
 }
 @media (prefers-reduced-motion: reduce) { .company::before { transition: none; } .company:hover::before { transform: none; } }
+
+/* Serif headlines; the name, menu and card titles stay in Inter Tight. */
+h1, .section-heading>h2, .sequence p, .contact h2, .ambition>div>p { font-family: Newsreader, Georgia, serif; letter-spacing: -.015em; }
