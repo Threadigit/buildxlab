@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Owner's core message: BuildX Lab is building the tool for the future of
+business, where two people run a business supported by AI agents, soft or hard
+(software or physical). Lead with this; it is being built, not finished.
+
 Owner chose direction B: a light technology first screen with a diagram of two
 people, AI agents, then build, sell and run, followed by a proof strip. The owner kept
 the emerald accent (#12a574) and asked for only the first screen to change:
