@@ -2,6 +2,49 @@
 
 ## Current layout (December 2026)
 
+No section menu: a floating name (sticky, CSS only) announces Founders,
+Technology, Training and Organisations. The message about building the tool for
+the future of business sits under Technology; the first screen keeps "Build a
+business that two people can run." Older menu and headline notes are replaced.
+
+Owner's core message: BuildX Lab is building the tool for the future of
+business, where two people run a business supported by AI agents, soft or hard
+(software or physical). Lead with this; it is being built, not finished.
+
+Owner chose direction B: a light technology first screen with a diagram of two
+people, AI agents, then build, sell and run, followed by a proof strip. The owner kept
+the emerald accent (#12a574) and asked for only the first screen to change:
+it is sans, while section headlines below stay in Newsreader. The diagram runs top
+to bottom on phones. This replaces earlier notes below where they differ.
+
+Owner direction: equally good on desktop and phone, and nothing that looks like a
+template or generated site. So: left aligned editorial grid, hairline rules, 4px
+corners, no pills, floating bars, badges or decorative shapes. The first screen is
+headline, short text, one button and a three column ledger of owner supplied
+figures. This replaces earlier first screen descriptions below.
+
+The owner asked for a modern day website (not a software screen): the first
+screen is light, with a floating header, centred sans headline and three tiles
+holding only owner supplied facts. It replaces the dark scenes described below.
+
+The owner found green artwork too strong: artwork is graphite and warm silver,
+with emerald used only for small highlights.
+
+The name is written BuildX Lab, with the logo's X (inline SVG) as the X, in the
+header and footer. The first screen is one dark full width scene: headline, one
+main action and four figures. The menu below is Founders, Build with us,
+Training, Organisations. This replaces older notes about the first screen.
+
+Technology is one bold offer (BuildxLab helps people build), not a menu item.
+The menu is Founders, Training, Organisations; this replaces four item notes below.
+
+Owner supplied (December 2026): AI agents handle 60% of the work at Novacrust
+and 58% at Pagoramp. 80% remains the target. Update these only from the owner.
+
+Copy is written in plain language for customers. The first screen offers three
+ways in (learn, build a company, organisation) beside the two incubated companies.
+Menu labels are Founders, Technology, Training, Organisations.
+
 Headlines use Newsreader (self hosted). The name and card titles stay in Inter
 Tight and body text in Inter.
 
