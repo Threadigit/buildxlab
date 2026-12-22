@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Clean up pass: the scrolling slogan section, filler labels, step numbers and the
+large plus sign are removed. Sections share one two column header. Do not
+reintroduce these. Older notes mentioning them are replaced.
+
 Colour (owner chose "calmer and more credible", after reading 8090.ai): warm
 neutrals. Paper #ecebeb, ink #1d1918, no bright accent. Sage #c2cbad is the only
 tint. Card artwork is neutral graphite. This replaces the emerald notes. The

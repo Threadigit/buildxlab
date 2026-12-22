@@ -29,7 +29,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 h1, h2, h3 { font-weight: 400; }
-h1, .section-heading>h2, .technology h2, .sequence p, .contact h2, .ambition>div>p { font-family: var(--serif); }
+h1, .section-heading>h2, .contact h2, .ambition>div>p { font-family: var(--serif); }
 h3 { font-family: var(--display); }
 .wrap { width: min(1240px, calc(100% - 2 * var(--gutter))); margin-inline: auto; }
 .keep-word { white-space: nowrap; }
@@ -99,31 +99,11 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 .key-people { background: #c2cbad; }
 .ratio-note { flex-basis: 100%; color: var(--muted); }
 
-/* Statement: holds the screen and lights up while scrolling */
-.sequence, .contact, .footer { background: var(--ink); color: var(--paper); }
-.sequence { overflow: clip; }
-.sequence>.wrap { padding-block: 160px; }
-.sequence p { font-size: clamp(34px, 5vw, 72px); line-height: 1.18; letter-spacing: -.02em; }
-.sequence .sequence-end { margin-top: .7em; color: #c2cbad; }
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) and (min-height: 560px) {
-    .sequence { min-height: 210vh; view-timeline: --statement block; }
-    .sequence>.wrap { position: sticky; top: 0; display: flex; flex-direction: column; justify-content: center; min-height: 100svh; padding-block: 40px; }
-    .sequence p { animation: light linear both; animation-timeline: --statement; }
-    .sequence p:nth-child(1) { animation-range: contain 0% contain 18%; }
-    .sequence p:nth-child(2) { animation-range: contain 22% contain 42%; }
-    .sequence p:nth-child(3) { animation-range: contain 46% contain 66%; }
-    .sequence p.sequence-end { animation-name: land; animation-range: contain 70% contain 90%; }
-    @keyframes light { from { color: #6f6e68; } to { color: var(--paper); } }
-    @keyframes land { from { color: #6f6e68; } to { color: #c2cbad; } }
-  }
-}
-
+.contact, .footer { background: var(--ink); color: var(--paper); }
 /* Sections */
 .band { padding-block: var(--space); }
-.band+.band { border-top: 1px solid var(--rule); }
-.section-top { display: grid; grid-template-columns: 1.25fr 1fr; gap: 88px; align-items: end; }
-.section-heading>h2 { max-width: 20ch; margin-top: 16px; font-size: clamp(34px, 3.8vw, 54px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+.section-top { display: grid; grid-template-columns: 1.25fr 1fr; gap: 88px; align-items: start; }
+.section-heading>h2 { max-width: 20ch; font-size: clamp(34px, 3.8vw, 54px); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
 .section-body>p { max-width: 54ch; }
 
 /* Companies */
@@ -145,9 +125,6 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 .company:hover .company-link, .company:focus-visible .company-link { text-decoration: underline; text-underline-offset: 6px; }
 
 /* Build with us */
-.technology { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
-.technology h2 { max-width: 18ch; font-size: clamp(36px, 5.4vw, 76px); line-height: 1.06; letter-spacing: -.02em; text-wrap: balance; }
-.build-note { max-width: 58ch; font-size: 18px; color: var(--muted); }
 
 /* Training */
 .tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 56px; }
@@ -161,9 +138,9 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 
 /* Organisations */
 .organisation-link { margin-top: 14px; }
-.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 64px; counter-reset: step; }
-.steps li { counter-increment: step; padding-top: 20px; border-top: 1px solid var(--ink); }
-.steps li::before { content: counter(step, decimal-leading-zero); display: block; margin-bottom: 36px; font-size: 13px; color: var(--muted); }
+.track>h3 { margin-top: auto; }
+.steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 64px; }
+.steps li { padding-top: 20px; border-top: 1px solid var(--ink); }
 .steps h3 { font-size: 28px; line-height: 1.2; letter-spacing: -.04em; }
 .steps p { margin-top: 8px; color: var(--muted); }
 
@@ -188,19 +165,19 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 @media (max-width: 1000px) {
   :root { --gutter: 32px; --space: 88px; }
   .introduction { grid-template-columns: 1fr; gap: 44px; min-height: 0; }
-  .system { width: 100%; max-width: 640px; }
+  .system { width: 100%; }
   .companies { grid-template-columns: 1fr 1fr; }
   .company { min-height: 520px; }
   .company:last-child { grid-column: 1 / -1; min-height: 360px; }
   .ambition, .section-top { grid-template-columns: 1fr; gap: 36px; }
   .section-top { gap: 20px; }
-  .ratio { max-width: 420px; }
+  .cells { grid-template-columns: repeat(20, 1fr); gap: 4px; }
   .steps { grid-template-columns: 1fr; gap: 28px; }
-  .steps li::before { margin-bottom: 12px; }
-}
+  }
 
 /* Phone: its own layout, not a squeezed desktop */
 @media (max-width: 700px) {
+  .cells { grid-template-columns: repeat(10, 1fr); }
   :root { --gutter: 20px; --space: 68px; }
   body { font-size: 16px; }
   .masthead { padding-block: 12px; }
@@ -229,7 +206,6 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
   .company, .company:last-child { grid-column: auto; min-height: 460px; padding: 24px; }
   .tracks { margin-top: 36px; }
   .track { min-height: 320px; padding: 24px; }
-  .sequence>.wrap { padding-block: 80px; }
   .contact>.wrap { padding-bottom: 64px; }
   .contact .button { display: flex; }
 }
@@ -252,7 +228,6 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 .section-tag { position: sticky; top: 0; z-index: 30; align-self: stretch; display: flex; align-items: center; gap: 14px; height: 72px; margin: calc(-1 * var(--space)) 0 56px; background: var(--paper); box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(0 -100vmax); border-bottom: 1px solid var(--rule); font: 400 30px/1 var(--display); letter-spacing: -.035em; }
 .section-tag .mark { width: 22px; height: 20px; margin: 0; fill: var(--accent); }
 .section-tag::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--accent); transform-origin: left; transform: scaleX(.08); }
-.technology>.section-tag { margin-bottom: 40px; }
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .section-tag::after { animation: read linear both; animation-timeline: --part; animation-range: exit-crossing 0% exit-crossing 100%; }
@@ -261,14 +236,8 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
     @keyframes slide { from { opacity: 0; transform: translateX(-48px); } to { opacity: 1; transform: none; } }
   }
 }
-.build-offer { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 24px; padding-top: 28px; border-top: 1px solid var(--rule); align-self: stretch; }
+.build-offer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--rule); align-self: stretch; }
 .build-offer p { font: 400 24px/1.3 var(--display); letter-spacing: -.02em; }
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .section-tag { animation: arrive linear both; animation-timeline: view(); animation-range: entry 0% entry 260%; }
-    @keyframes arrive { from { opacity: 0; transform: translateY(28px) scale(.9); } to { opacity: 1; transform: none; } }
-  }
-}
 @media (max-width: 700px) {
   .section-tag { height: 58px; margin-bottom: 32px; font-size: 23px; gap: 11px; }
   .section-tag .mark { width: 17px; height: 15px; }
@@ -296,3 +265,5 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 .key-people { background: #d3d1d0; }
 /* Keep the two role names on one line where the diagram runs left to right. */
 @media (min-width: 1200px) { .people .node { padding-inline: 12px; } .people .node b { font-size: 18px; white-space: nowrap; } }
+/* Keep the three card dividers on one line. */
+@media (min-width: 1001px) { .company-open { min-height: 157px; } }
