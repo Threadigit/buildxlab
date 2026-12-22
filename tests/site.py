@@ -26,10 +26,10 @@ with sync_playwright() as p:
    if path=='/':
     assert page.locator('.company-team').count()==2
     assert page.get_by_role('heading',name='Companies currently in incubation.').count()==1
-    assert page.locator('.also li').count()==3 and page.locator('.terms dt').count()==4 and 'Answer needed' not in page.content()
-    assert [a.get_attribute('href') for a in page.locator('.also a').all()]==['/training','/technology','/organisations']
+    assert page.locator('.also li').count()==2 and page.locator('.terms dt').count()==4 and 'Answer needed' not in page.content()
+    assert [a.get_attribute('href') for a in page.locator('.also a').all()]==['/training','/organisations']
     assert page.locator('.track').count()==0 and page.locator('.steps').count()==0
-    assert all(page.locator(i).count()==1 for i in ['#companies','#technology','#builders','#organisations'])
+    assert all(page.locator(i).count()==1 for i in ['#companies','#builders','#organisations'])
   assert not errors,errors
   assert not failed,failed
   print(f'PASS {width}x{height}: four pages, content, links and first-party loading')

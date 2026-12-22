@@ -178,3 +178,6 @@ Keep service descriptions specific to the work. Training actions are enquiries
 by email, not links to course pages. Avoid repeated slogans in the margin or
 footer. Align the ambition text to the introductory column; stack the corporate
 section at tablet widths so its approved heading has enough space.
+
+Home lists only Training and Organisations, side by side as equal cards (owner
+request, replaces the earlier full width Training card).
