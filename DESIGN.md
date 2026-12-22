@@ -2,6 +2,9 @@
 
 ## Current layout (December 2026)
 
+The home hero has one button, "Tell us what you're building" (owner removed
+"See the companies"). The hero stacks up to 1150px so the diagram has room.
+
 Service pages (latest, replaces the artwork banners below): light typographic
 intro with the X mark and page name, then one dark panel holding the content.
 Owner found image banners and grey cards unattractive.
