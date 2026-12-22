@@ -22,7 +22,6 @@ with sync_playwright() as p:
     target=link.get_attribute('href')
     if len(target)>1:assert page.locator(target).count()==1,(path,target)
    assert page.get_by_role('link',name='Talk to us',exact=True).bounding_box()['height']>=44
-   assert page.locator('.header-link').bounding_box()['height']>=44
    assert page.evaluate("performance.getEntriesByType('resource').every(r=>new URL(r.name).origin===location.origin)"),'third-party startup request'
    if path=='/':
     assert page.locator('.company-team').count()==2

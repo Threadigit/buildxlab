@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Owner rejects arrow icons (they read as generated) and a loose Organisations
+link in the header. All three other services are artwork cards, training largest.
+The closing block is two columns.
+
 Home page lists other services under "Other ways to work with us.": Training
 first as a large card (same training founders get), then Technology and
 Organisations.
