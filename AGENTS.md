@@ -43,5 +43,5 @@ There is no section menu (owner removed it). Each section name floats at the top
 while that section is being read. The owner removed the floating
 "Founders" name from the home page only.
 
-Also confirmed by the owner: training is online, and organisation work starts
+Also confirmed by the owner: training is online, runs 12 weeks on weekends only, and organisation work starts
 with a 30 minute call.
