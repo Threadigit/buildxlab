@@ -165,7 +165,7 @@ Do not introduce animations that hide content or external startup requests.
 - Say "Companies currently in incubation." for Novacrust and Pagoramp. Link to
   https://novacrust.com/ and https://pagoramp.com/.
 - Mention potential funding without naming a funding partner or promising it.
-- The corporate heading is "Help Corporate Organisations make the transition".
+- The corporate heading is "Get daily work done with less manual effort."
 - Use x@buybuild.xyz until an official contact is supplied.
 
 The supplied new X logo appears beside the name in the footer only. No old B/X

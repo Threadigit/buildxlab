@@ -36,7 +36,8 @@ Use Inter Tight for every headline, the name and card titles (no serif), with no
 The company heading is "Companies currently in incubation."
 
 Polish the current design rather than replacing it. A dark incubation section is
-authorized. The corporate heading is "Help Corporate Organisations make the transition".
+authorized. The corporate heading is "Get daily work done with less manual effort."
+(owner changed it from "Help Corporate Organisations make the transition").
 
 There is no section menu (owner removed it). Each section name floats at the top
 while that section is being read. The owner removed the floating
