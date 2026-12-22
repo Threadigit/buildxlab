@@ -320,3 +320,15 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
   .track { padding: 24px; }
   .steps, .diagram { margin-top: 32px; }
 }
+/* One layout for large artwork blocks: headline left, support right */
+@media (min-width: 901px) {
+  .page-hero>div, .service-lead a { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr auto auto; column-gap: 88px; justify-items: start; align-content: stretch; }
+  .page-hero>div { min-height: 400px; }
+  .service-lead a { min-height: 320px; }
+  .page-label, .service-lead h3 { grid-area: 1 / 1 / 2 / -1; align-self: start; margin: 0; padding: 0; }
+  .page-hero h1, .service-lead .service-line { grid-area: 2 / 1 / 4 / 2; align-self: end; margin: 0; padding: 0; }
+  .page-lead, .service-lead .service-line+p { grid-area: 2 / 2; align-self: end; margin: 0 0 24px; }
+  .page-hero .button, .service-lead .service-go { grid-area: 3 / 2; margin: 0; }
+}
+.company { min-height: 500px; }
+.ambition { padding-top: var(--space); }

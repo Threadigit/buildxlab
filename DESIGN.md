@@ -2,6 +2,11 @@
 
 ## Current layout (December 2026)
 
+Premium bar (owner): restraint, no repeated figures, no stray divider lines. The
+home hero has no proof strip (the figures live on the company cards). Large
+artwork blocks put the headline left and support right. Organisations shows no
+startup figures.
+
 Service pages: artwork hero matching the home card, one content block, proof
 figures or diagram, closing block. No "More from" link list (owner rejected it,
 the footer already links every page). No floating divider
