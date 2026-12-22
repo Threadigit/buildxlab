@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Service pages: artwork hero matching the home card, one content block, proof
+figures or diagram, links to the other pages, closing block. No floating divider
+lines in empty space.
+
 Owner rejects arrow icons (they read as generated) and a loose Organisations
 link in the header. All three other services are artwork cards, training largest.
 The closing block is two columns.
