@@ -171,7 +171,7 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
 /* Each part announces itself: a full width title that stays while you read it. */
-#companies, #technology, #builders, #organisations { view-timeline: --part block; }
+#founders, #technology, #builders, #organisations { view-timeline: --part block; }
 .section-tag { position: sticky; top: 0; z-index: 30; align-self: stretch; display: flex; align-items: center; gap: 14px; height: 72px; margin: calc(-1 * var(--space)) 0 56px; background: var(--paper); box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(0 -100vmax); border-bottom: 1px solid var(--rule); font: 400 30px/1 var(--display); letter-spacing: -.035em; }
 .section-tag .mark { width: 22px; height: 20px; margin: 0; fill: var(--accent); }
 .section-tag::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--accent); transform-origin: left; transform: scaleX(.08); }
