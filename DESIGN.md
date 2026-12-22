@@ -2,9 +2,10 @@
 
 ## Current layout (December 2026)
 
-Owner wants visitors to see the Product Builder and Market Builder working with
-AI agents to build, sell and run. It is a still, full width drawing (class map)
-on Home and Technology. No animation, glow or green.
+Owner wants visitors to see the two builders working with AI agents, and asked
+for something very creative (diagrams and a table were rejected). "A company of
+two" (class crew) draws two human staff passes and agent desks for Build, Sell
+and Run, on Home and Technology. No animation.
 
 Home opening (owner approved on preview): headline, one line, one button, then
 the Novacrust and Pagoramp cards. The cards live only here, and the funding

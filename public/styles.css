@@ -381,39 +381,59 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
   .opening .companies { grid-template-columns: 1fr; }
   .opening .company, .opening .company:last-child { min-height: 0; padding: 24px; }
 }
-/* The picture: two people, AI agents, the work. Still, no motion */
-.map { display: grid; grid-template-columns: minmax(0, 1fr) 88px minmax(0, 1fr) 88px minmax(0, 1fr); grid-template-rows: auto 360px; margin-top: 72px; }
-.map ul { list-style: none; padding: 0; display: grid; gap: 16px; }
-.map-label { grid-row: 1; padding-bottom: 14px; margin-bottom: 24px; border-bottom: 1px solid var(--ink); font-size: 14px; }
-.map-l1 { grid-column: 1; } .map-l2 { grid-column: 3; } .map-l3 { grid-column: 5; }
-.map li, .map-agents p { display: flex; flex-direction: column; justify-content: center; gap: 4px; border-radius: 12px; }
-.map li { padding: 20px 24px; background: #f7f6f6; border: 1px solid var(--rule); }
-.map b { font: 400 24px/1.2 var(--display); letter-spacing: -.025em; }
-.map span { font-size: 14px; line-height: 1.45; color: var(--muted); }
-.map-people { grid-column: 1; grid-row: 2; grid-template-rows: 1fr 1fr; }
-.map-agents { grid-column: 3; grid-row: 2; display: grid; }
-.map-agents p { padding: 28px; background: var(--ink); color: #f8f7f4; }
-.map-agents b { font-size: clamp(30px, 3vw, 42px); }
-.map-agents span { max-width: 22ch; color: #c9c5c3; }
-.map-work { grid-column: 5; grid-row: 2; grid-template-rows: repeat(3, 1fr); }
-.map-wire { grid-column: 2; grid-row: 2; width: 100%; height: 100%; overflow: visible; fill: none; stroke: #9a9390; stroke-width: 1; }
-.map-wire.out { grid-column: 4; }
-.map-wire path { vector-effect: non-scaling-stroke; }
-.map-wire.down { display: none; }
-@media (max-width: 900px) {
-  .map { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; margin-top: 40px; }
-  .map-label { display: none; }
-  .map > * { grid-column: 1; grid-row: auto; }
-  .map-wire.out { grid-column: 1; }
-  .map-wire.across { display: none; }
-  .map-wire.down { display: block; height: 40px; }
-  .map-people { grid-template-columns: 1fr 1fr; grid-template-rows: none; gap: 12px; }
-  .map-work { grid-template-columns: repeat(3, 1fr); grid-template-rows: none; gap: 8px; }
-  .map li { padding: 14px 10px; text-align: center; }
-  .map b { font-size: 17px; }
-  .map span { font-size: 12px; }
-  .map-agents p { align-items: center; padding: 20px; text-align: center; }
-  .map-agents b { font-size: 26px; }
-  .map-agents span { max-width: 30ch; }
+/* A company of two, drawn as staff passes */
+.crew { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 0 64px; margin-top: 80px; padding: 64px; border-radius: 24px; background: var(--ink); color: #f8f7f4; overflow: hidden; }
+.crew ul { list-style: none; padding: 0; }
+.crew-head { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 48px; }
+.crew-head>:first-child { font: 400 clamp(40px, 5.6vw, 80px)/1.02 var(--display); letter-spacing: -.05em; }
+.crew-head p { max-width: 24ch; font-size: 18px; color: #c9c5c3; }
+.passes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-content: start; padding-top: 56px !important; }
+.pass { position: relative; display: flex; flex-direction: column; min-height: 340px; padding: 56px 24px 24px; border-radius: 18px; background: #f4f2ee; color: var(--ink); box-shadow: 0 30px 50px rgb(0 0 0 / .45); transform-origin: 50% 0; }
+.pass::before { content: ""; position: absolute; top: 18px; left: 50%; width: 56px; height: 10px; margin-left: -28px; border-radius: 8px; background: var(--ink); }
+.pass::after { content: ""; position: absolute; bottom: calc(100% - 22px); left: 50%; width: 3px; height: 200px; margin-left: -1px; background: #c2cbad; }
+.pass-a { transform: rotate(-3deg); }
+.pass-b { transform: rotate(2.5deg); margin-top: 28px; }
+.pass-top { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; border-bottom: 1px solid var(--ink); font-size: 13px; }
+.pass-top .mark { width: 16px; height: 16px; fill: currentColor; }
+.pass-who { margin-top: auto; padding-top: 32px; font: 400 clamp(34px, 3.6vw, 56px)/1 var(--display); letter-spacing: -.05em; }
+.pass-role { margin-top: 16px; font: 400 19px/1.3 var(--display); letter-spacing: -.02em; }
+.pass-does { font-size: 14px; color: var(--muted); }
+.floors { padding-top: 56px; }
+.floor { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding-block: 20px; border-top: 1px solid rgb(255 255 255 / .16); }
+.floor h4 { font: 400 30px/1.2 var(--display); letter-spacing: -.035em; padding-top: 10px; }
+.floor ul { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.floor li { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; min-height: 92px; padding: 14px 16px; border: 1px dashed rgb(255 255 255 / .28); border-radius: 12px; }
+.floor li:only-child { grid-column: 1 / -1; }
+.floor li span { font-size: 12px; color: #c2cbad; }
+.floor li b { font: 400 17px/1.25 var(--display); letter-spacing: -.01em; }
+.crew-note { grid-column: 1 / -1; margin-top: 40px; font-size: 14px; color: #a9a4a1; }
+@media (max-width: 1000px) { .crew { grid-template-columns: minmax(0, 1fr); } .floors { padding-top: 40px; } }
+@media (max-width: 700px) {
+  .crew { margin-top: 40px; padding: 28px 18px; border-radius: 18px; }
+  .passes { gap: 10px; padding-top: 40px !important; }
+  .pass { min-height: 250px; padding: 44px 12px 16px; }
+  .pass-who { font-size: 30px; }
+  .pass-role { font-size: 15px; }
+  .pass-does { font-size: 12px; }
+  .floor { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .floor h4 { padding: 0; font-size: 26px; }
+  .floor ul { gap: 8px; }
+  .floor li { padding: 12px; }
+  .floor li b { font-size: 15px; }
 }
-@media (max-width: 360px) { .map li { padding-inline: 4px; } .map-people b { font-size: 15px; } }
+/* The passes hang from a rail that sits below the headline */
+.passes { position: relative; margin-top: 32px; padding-top: 64px !important; }
+.passes::before { content: ""; position: absolute; top: 24px; left: 0; right: 0; height: 3px; border-radius: 2px; background: rgb(255 255 255 / .28); }
+.pass::after { height: 62px; }
+.pass-b::after { height: 90px; }
+.floors { margin-top: 32px; }
+.floor h4 { margin: 0; }
+@media (max-width: 1000px) { .floors { margin-top: 0; } }
+@media (max-width: 700px) {
+  .passes { margin-top: 16px; padding-top: 56px !important; }
+  .pass::after { height: 54px; }
+  .pass-b::after { height: 82px; }
+  .floor { align-content: start; padding-block: 16px; }
+  .floor h4 { line-height: 1.2; }
+  .floor li { min-height: 76px; gap: 8px; }
+}
