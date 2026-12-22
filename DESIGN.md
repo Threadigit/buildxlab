@@ -2,6 +2,11 @@
 
 ## Current layout (December 2026)
 
+No section menu: a floating name (sticky, CSS only) announces Founders,
+Technology, Training and Organisations. The message about building the tool for
+the future of business sits under Technology; the first screen keeps "Build a
+business that two people can run." Older menu and headline notes are replaced.
+
 Owner's core message: BuildX Lab is building the tool for the future of
 business, where two people run a business supported by AI agents, soft or hard
 (software or physical). Lead with this; it is being built, not finished.

@@ -21,12 +21,11 @@ The ambition is a company of no more than two people, equipped with the right
 technology stack, with technology doing 80% of the work. Keep this aspirational.
 Do not add the standalone "Start with AI-native building" section.
 
-Use Inter Tight for the first screen, name and card titles, Newsreader for section headlines below, and the menu that scrolls beneath the introduction
-before sticking to the viewport. Retain the clearer full-width training hierarchy.
+Use Inter Tight for the first screen, name and card titles, Newsreader for section headlines below, with no section menu. Retain the clearer full-width training hierarchy.
 The company heading is "Companies currently in incubation."
 
 Polish the current design rather than replacing it. A dark incubation section is
 authorized. The corporate heading is "Help Corporate Organisations make the transition".
 
-Use a fine underline for the current menu label, with no filled active block or
-permanent menu divider lines. Indicators appear only after reaching a section.
+There is no section menu (owner removed it). Each section name floats at the top
+while that section is being read.
