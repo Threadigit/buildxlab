@@ -87,6 +87,9 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 .companies>a { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; min-height: 340px; padding: 34px; border-radius: 14px; color: #f8f7f4; background: repeating-linear-gradient(90deg, transparent 0 39px, rgb(255 255 255 / .07) 39px 40px), radial-gradient(120% 90% at 100% 100%, rgb(255 90 31 / .55), transparent 62%), var(--ink); }
 .companies>a:nth-child(2) { background: repeating-linear-gradient(0deg, transparent 0 39px, rgb(255 255 255 / .07) 39px 40px), radial-gradient(120% 90% at 0% 100%, rgb(255 90 31 / .55), transparent 62%), var(--ink); }
 .company-name { font: 400 clamp(36px, 4.4vw, 58px)/1.1 var(--display); letter-spacing: -.035em; }
+.company-team { display: flex; align-items: baseline; gap: 14px; font-size: 16px; }
+.company-team strong { font: 400 96px/1 var(--display); color: var(--accent); }
+.company-revenue { align-self: flex-start; margin-top: -12px; padding: 4px 14px; border: 1px solid rgb(255 255 255 / .35); border-radius: 99px; font-size: 13px; }
 .company-domain { font-size: 14px; }
 .companies>a:hover .company-domain, .companies>a:focus-visible .company-domain { text-decoration: underline; text-underline-offset: 6px; }
 
