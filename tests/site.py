@@ -36,6 +36,6 @@ with sync_playwright() as p:
   page.close()
  page=browser.new_page(java_script_enabled=False,ignore_https_errors=secure)
  page.goto(base+'/training',wait_until='networkidle')
- assert page.locator('h1').is_visible() and page.locator('.track>a').count()==2
+ assert page.locator('h1').is_visible() and page.locator('.track li').count()==6
  print('PASS no-JavaScript rendering')
  browser.close()

@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Each service page has its own main block: Training two wide role rows with three
+stages each, Technology the system drawing in a dark panel, Organisations three
+stages side by side.
+
 Premium bar (owner): restraint, no repeated figures, no stray divider lines. The
 home hero has no proof strip (the figures live on the company cards). Large
 artwork blocks put the headline left and support right. Organisations shows no
