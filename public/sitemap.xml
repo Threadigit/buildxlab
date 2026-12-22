@@ -1,2 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://buildxlab.co/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://buildxlab.co/</loc></url>
+  <url><loc>https://buildxlab.co/technology</loc></url>
+  <url><loc>https://buildxlab.co/training</loc></url>
+  <url><loc>https://buildxlab.co/organisations</loc></url>
+</urlset>

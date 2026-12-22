@@ -2,6 +2,35 @@
 
 ## Current layout (December 2026)
 
+Service pages (latest, replaces the artwork banners below): light typographic
+intro with the X mark and page name, then one dark panel holding the content.
+Owner found image banners and grey cards unattractive.
+
+Each service page has its own main block: Training two wide role rows with three
+stages each, Technology the system drawing in a dark panel, Organisations three
+stages side by side.
+
+Premium bar (owner): restraint, no repeated figures, no stray divider lines. The
+home hero has no proof strip (the figures live on the company cards). Large
+artwork blocks put the headline left and support right. Organisations shows no
+startup figures.
+
+Service pages: artwork hero matching the home card, one content block, proof
+figures or diagram, closing block. No "More from" link list (owner rejected it,
+the footer already links every page). No floating divider
+lines in empty space.
+
+Owner rejects arrow icons (they read as generated) and a loose Organisations
+link in the header. All three other services are artwork cards, training largest.
+The closing block is two columns.
+
+Home page lists other services under "Other ways to work with us.": Training
+first as a large card (same training founders get), then Technology and
+Organisations.
+
+Split into four pages: founders on the home page, the other three parts on their
+own pages. Founder terms show as a heading beside four question and answer rows.
+
 One typeface: Inter Tight for all headings. No serif anywhere; older notes
 about Newsreader are replaced.
 

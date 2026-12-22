@@ -1,5 +1,13 @@
 # BuildxLab site
 
+Four pages: the home page leads with founder incubation and gives Technology,
+Training and Organisations one line each, linking to /technology, /training and
+/organisations. Keep all four parts. Founder terms, confirmed by the
+owner: product and go to market help with AI tools and agents, partner funding
+for selected companies, a revenue share (no percentage given), founders from
+idea to revenue including solo founders, and a reply within one week. Add no
+further terms without the owner.
+
 Read README.md and DEPLOYMENT.md before changes. Keep the site static, lightweight,
 responsive, keyboard accessible and functional without JavaScript.
 
@@ -30,3 +38,6 @@ authorized. The corporate heading is "Help Corporate Organisations make the tran
 
 There is no section menu (owner removed it). Each section name floats at the top
 while that section is being read.
+
+Also confirmed by the owner: training is online, and organisation work starts
+with a 30 minute call.
