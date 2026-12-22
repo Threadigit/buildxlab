@@ -2,6 +2,13 @@
 
 ## Current layout (December 2026)
 
+The owner asked for a modern day website (not a software screen): the first
+screen is light, with a floating header, centred sans headline and three tiles
+holding only owner supplied facts. It replaces the dark scenes described below.
+
+The owner found green artwork too strong: artwork is graphite and warm silver,
+with emerald used only for small highlights.
+
 The name is written BuildX Lab, with the logo's X (inline SVG) as the X, in the
 header and footer. The first screen is one dark full width scene: headline, one
 main action and four figures. The menu below is Founders, Build with us,
