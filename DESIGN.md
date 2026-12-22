@@ -2,6 +2,19 @@
 
 ## Current layout (December 2026)
 
+Owner wants visitors to see the two builders working with AI agents, and asked
+for something very creative (diagrams and a table were rejected). "A company of
+two" (class crew) draws two human staff passes and agent desks for Build, Sell
+and Run, on Home and Technology. No animation.
+
+Home opening (owner approved on preview): headline, one line, one button, then
+the Novacrust and Pagoramp cards. The cards live only here, and the funding
+sentence sits in the Founders section.
+
+Owner rejected both the animated node diagram and the Build, Sell, Run panel.
+The home opening is type only, and Technology explains the three stages as
+still text. Do not add hero animation without the owner supplying a reference.
+
 The home hero has one button, "Tell us what you're building" (owner removed
 "See the companies"). The hero stacks up to 1150px so the diagram has room.
 
