@@ -27,7 +27,7 @@ with sync_playwright() as p:
    tag=page.locator(f'#{sid} .section-tag')
    assert tag.inner_text().strip()==name
    box=tag.bounding_box()
-   assert 0<=box['y']<=20,f'{name} label not floating at {width}: {box}'
+   assert -1<=box['y']<=1,f'{name} label not floating at {width}: {box}'
   assert '80%' in page.locator('.ambition').inner_text()
   assert page.get_by_role('heading',name='Companies currently in incubation.').count()==1
   assert page.locator('.company-team').count()==2
