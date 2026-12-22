@@ -2,6 +2,10 @@
 
 ## Current layout (December 2026)
 
+Copy is written in plain language for customers. The first screen offers three
+ways in (learn, build a company, organisation) beside the two incubated companies.
+Menu labels are Founders, Technology, Training, Organisations.
+
 Headlines use Newsreader (self hosted). The name and card titles stay in Inter
 Tight and body text in Inter.
 

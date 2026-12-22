@@ -24,7 +24,7 @@ with sync_playwright() as p:
   assert page.locator('.navigation').evaluate("e=>getComputedStyle(e).borderTopWidth==='0px'&&getComputedStyle(e).borderBottomWidth==='0px'"),'menu must not have permanent divider lines'
   assert page.locator('.nav-label').evaluate_all("els=>els.every(e=>getComputedStyle(e,'::after').opacity==='0')"),'indicators must stay hidden before a section is reached'
   assert page.get_by_role('link',name='Talk to us',exact=True).bounding_box()['height']>=44
-  page.get_by_role('link',name='Builders',exact=True).click()
+  page.get_by_role('link',name='Training',exact=True).click()
   page.wait_for_function("location.hash==='#builders'")
   assert page.locator('#builders-title').is_visible()
   nav=page.locator('.navigation').bounding_box()
@@ -74,7 +74,7 @@ with sync_playwright() as p:
  # Core copy and navigation continue to work without JavaScript.
  page=browser.new_page(java_script_enabled=False,ignore_https_errors=bool(os.environ.get('CODEX_PROXY_CERT')))
  page.goto(base,wait_until='networkidle');assert page.locator('h1').is_visible();assert page.locator('.track>a').count()==2
- page.get_by_role('link',name='Builders',exact=True).click()
+ page.get_by_role('link',name='Training',exact=True).click()
  # Poll from Python: page-level animation-frame polling is disabled with JavaScript off.
  for _ in range(40):
   if abs(page.locator('.navigation').bounding_box()['y'])<2:break

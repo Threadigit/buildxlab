@@ -211,3 +211,56 @@ h1 { font-size: clamp(34px, 4.5vw, 62px); line-height: 1.1; letter-spacing: -.03
 
 /* Serif headlines; the name, menu and card titles stay in Inter Tight. */
 h1, .section-heading>h2, .sequence p, .contact h2, .ambition>div>p { font-family: Newsreader, Georgia, serif; letter-spacing: -.015em; }
+
+/* First screen: the promise, three ways in, and the proof. */
+.introduction { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 64px; align-items: stretch; min-height: min(760px, calc(100svh - 154px)); padding-block: 24px 32px; }
+.intro-copy { align-self: center; }
+h1 { font-size: clamp(40px, 5.2vw, 74px); line-height: 1.04; letter-spacing: -.025em !important; max-width: 15ch; margin-top: 22px; text-wrap: balance; }
+.lead { margin-top: 24px; max-width: 50ch; }
+.doors, .proof ul { list-style: none; margin: 0; padding: 0; }
+.doors { margin-top: 40px; border-top: 1px solid var(--rule); }
+.doors a { display: grid; grid-template-columns: 210px 1fr auto; gap: 16px; align-items: center; min-height: 60px; border-bottom: 1px solid var(--rule); transition: padding .25s, background-color .25s; }
+.doors a:hover, .doors a:focus-visible { background: var(--card); padding-inline: 14px; }
+.door-who { font-weight: 500; font-size: 15px; }
+.door-what { color: var(--muted); font-size: 14px; }
+.proof { display: flex; flex-direction: column; justify-content: space-between; gap: 120px; padding: 28px; border-radius: 12px; color: #f8f7f4; background: linear-gradient(rgb(10 12 10 / .35), rgb(10 12 10 / .7)), var(--art) center / cover, var(--ink); }
+.proof h2 { font: 400 13px/1.6 Inter, Arial, sans-serif; }
+.proof li { border-top: 1px solid rgb(255 255 255 / .28); }
+.proof a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 2px 16px; padding-block: 20px; }
+.proof-name { font: 400 30px/1.2 var(--display); letter-spacing: -.025em; }
+.proof-facts { grid-column: 1; font-size: 14px; color: #dcdbd5; }
+.proof .arrow { grid-column: 2; grid-row: 1 / span 2; }
+.proof a:hover .proof-name { text-decoration: underline; text-underline-offset: 7px; text-decoration-thickness: 1px; }
+.button { transition: background-color .2s, color .2s; }
+
+/* Fine frame lines either side of the content. */
+.band { position: relative; }
+.band::before { content: ""; position: absolute; inset: 0 -28px; border-inline: 1px solid rgb(21 21 20 / .07); pointer-events: none; }
+
+/* The statement holds the screen and lights up as you scroll. */
+.sequence { overflow: clip; }
+.sequence p:not(.sequence-end) { animation: none; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) and (min-height: 560px) {
+    .sequence { min-height: 210vh; overflow: clip; view-timeline: --statement block; }
+    .sequence>.wrap { position: sticky; top: 58px; display: flex; flex-direction: column; justify-content: center; min-height: calc(100svh - 58px); padding-block: 40px; }
+    .sequence p, .sequence p:not(.sequence-end) { animation: light linear both; animation-timeline: --statement; }
+    .sequence p:nth-child(1) { animation-range: contain 0% contain 18%; }
+    .sequence p:nth-child(2) { animation-range: contain 22% contain 42%; }
+    .sequence p:nth-child(3) { animation-range: contain 46% contain 66%; }
+    .sequence p.sequence-end { animation-name: land; animation-range: contain 70% contain 90%; }
+    @keyframes land { from { color: #6f6d67; } to { color: var(--accent); } }
+  }
+}
+@media (max-width: 1000px) {
+  .introduction { grid-template-columns: 1fr; gap: 40px; min-height: 0; padding-block: 36px; }
+  .proof { gap: 40px; }
+}
+@media (max-width: 700px) {
+  h1 { font-size: clamp(38px, 11vw, 56px); }
+  .doors { margin-top: 30px; }
+  .doors a { grid-template-columns: 1fr auto; gap: 0 14px; padding-block: 12px; }
+  .door-what { grid-column: 1; }
+  .doors .arrow { grid-column: 2; grid-row: 1 / span 2; }
+  .band::before { display: none; }
+}
