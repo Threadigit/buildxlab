@@ -3,8 +3,8 @@
 Four pages: the home page leads with founder incubation and gives Technology,
 Training and Organisations one line each, linking to /technology, /training and
 /organisations. Keep all four parts. Later the owner removed the Technology card from the home
-page: home lists only Training and Organisations; /technology stays and is
-linked in the footer. Founder terms, confirmed by the
+page: home lists only Training and Organisations; /technology stays at its address, but the owner
+also removed its footer link, so no page links to it. Founder terms, confirmed by the
 owner: product and go to market help with AI tools and agents, partner funding
 for selected companies, a revenue share (no percentage given), founders from
 idea to revenue including solo founders, and a reply within one week. Add no
