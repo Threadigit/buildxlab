@@ -38,3 +38,6 @@ authorized. The corporate heading is "Help Corporate Organisations make the tran
 
 There is no section menu (owner removed it). Each section name floats at the top
 while that section is being read.
+
+Also confirmed by the owner: training is online, and organisation work starts
+with a 30 minute call.
