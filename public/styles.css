@@ -294,3 +294,5 @@ figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; fo
 .cells i:nth-child(n+81) { background: #d3d1d0; }
 .key { border-radius: 2px; background: #30a14e; }
 .key-people { background: #d3d1d0; }
+/* Keep the two role names on one line where the diagram runs left to right. */
+@media (min-width: 1200px) { .people .node { padding-inline: 12px; } .people .node b { font-size: 18px; white-space: nowrap; } }
